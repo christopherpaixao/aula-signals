@@ -1,0 +1,11 @@
+<p>Nosso Signal: {{ exemploCount() }}</p>
+<p>Nosso Observable: {{ exemploCount$ | async }}</p>
+<p>Nosso Signal: {{ exemploComputed() }}</p>
+
+<p>Show Count: {{ showCount() }}</p>
+
+<!-- <on-push></on-push> -->
+
+<button (click)="executar()">Executar</button>
+
+<button (click)="alterar()">Alterar</button>
